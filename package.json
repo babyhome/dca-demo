@@ -24,9 +24,14 @@
     "hardhat"
   ],
   "dependencies": {
-    "encrypted-types": "^0.0.4",
+    "@chainlink/contracts": "^1.4.0",
     "@fhevm/solidity": "^0.7.0",
-    "@zama-fhe/oracle-solidity": "^0.1.0"
+    "@openzeppelin/contracts": "^5.1.0",
+    "@openzeppelin/contracts-confidential": "^0.1.0",
+    "@openzeppelin/contracts-upgradeable": "^5.1.0",
+    "@zama-fhe/oracle-solidity": "^0.1.0",
+    "encrypted-types": "^0.0.4",
+    "lucide-react": "^0.539.0"
   },
   "devDependencies": {
     "@fhevm/hardhat-plugin": "^0.0.1-6",
